@@ -107,7 +107,6 @@ require (
 	github.com/golang/snappy v0.0.4 // indirect
 	github.com/google/certificate-transparency-go v1.3.2 // indirect
 	github.com/google/gnostic-models v0.7.0 // indirect
-	github.com/google/go-github/v73 v73.0.0 // indirect
 	github.com/google/go-querystring v1.1.0 // indirect
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/grpc-ecosystem/grpc-gateway/v2 v2.27.7 // indirect
@@ -208,7 +207,7 @@ require (
 	github.com/docker/hub-tool v0.4.6
 	github.com/fatih/color v1.19.0
 	github.com/google/go-containerregistry v0.21.6
-	github.com/google/go-github/v49 v49.1.0
+	github.com/google/go-github/v73 v73.0.0
 	github.com/inconshreveable/mousetrap v1.1.0 // indirect
 	github.com/rodaine/table v1.3.1
 	github.com/sassoftware/relic/v7 v7.6.2

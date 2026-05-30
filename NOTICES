@@ -1,0 +1,30 @@
+# Third-Party Notices
+
+This project includes dependencies licensed under the Mozilla Public License 2.0 (MPL-2.0).
+
+## MPL-2.0 Licensed Dependencies
+
+The following dependencies are licensed under MPL-2.0:
+
+- github.com/hashicorp/go-cleanhttp v0.5.2
+- github.com/hashicorp/go-retryablehttp v0.7.8
+
+Source code for these dependencies is available from their respective repositories on GitHub.
+
+### MPL-2.0 License Obligations
+
+The Mozilla Public License 2.0 requires that:
+1. Source code for covered files must be made available
+2. Modifications to covered files must be disclosed
+3. Larger works may be distributed under different terms, but the MPL-2.0 covered files remain under MPL-2.0
+
+For the complete text of the MPL-2.0 license, see: https://www.mozilla.org/en-US/MPL/2.0/
+
+## License Information
+
+For complete license information for all dependencies, please run:
+```
+go list -m -json all | jq -r '.Path'
+```
+
+And refer to the LICENSE files in each dependency's repository.
